@@ -1,0 +1,22 @@
+{
+  "name": "measurescale",
+  "version": "1.0.0",
+  "description": "MeasureScale turns your Google Search Console, Google Analytics 4 and Google Ads data into clear SEO and marketing answers: traffic anomalies, content decay, ranking opportunities, keyword cannibalization, AI search traffic, search clicks joined with GA4 conversions and revenue, and Google Ads performance.",
+  "author": {
+    "name": "MeasureScale"
+  },
+  "homepage": "https://measurescale.com",
+  "repository": "https://github.com/awesomemotive/measurescale-grok-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "seo",
+    "search console",
+    "google analytics",
+    "ga4",
+    "google ads",
+    "analytics",
+    "content decay",
+    "ai search"
+  ]
+}
